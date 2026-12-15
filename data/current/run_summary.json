@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-14T14:20:29.035560+00:00",
+  "fetched_at_utc": "2026-12-15T19:36:23.385819+00:00",
   "catalog_course_count": 298,
   "excluded_categories": [
     "期間限定"
@@ -18,7 +18,7 @@
   "course_count": 290,
   "successful_course_count": 290,
   "failed_course_count": 0,
-  "ranking_row_count": 23942,
-  "duration_seconds": 155.72,
+  "ranking_row_count": 23943,
+  "duration_seconds": 116.18,
   "sleep_seconds_per_course": 0.2
 }
